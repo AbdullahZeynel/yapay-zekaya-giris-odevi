@@ -1,0 +1,166 @@
+{
+  "dataset": {
+    "name": "sklearn.datasets.load_digits",
+    "n_samples": 1797,
+    "n_features": 64,
+    "n_classes": 10,
+    "image_shape": [
+      8,
+      8
+    ],
+    "pixel_min": 0,
+    "pixel_max": 16
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "n_train": 1437,
+    "n_test": 360
+  },
+  "model": {
+    "pipeline": "StandardScaler + SVC",
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": 0.001,
+    "probability": true,
+    "random_state": 42
+  },
+  "accuracy": 0.988889,
+  "macro_f1": 0.988801,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "confusion_matrix": [
+    [
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      35
+    ]
+  ],
+  "confusion_matrix_axes": "satırlar: gerçek sınıf, sütunlar: tahmin edilen sınıf"
+}
