@@ -8,7 +8,20 @@
   <style>body{margin:0}</style>
 </head>
 <body>
-  <div id="root"><p style="font-family:sans-serif;padding:2rem;color:#555">Uygulama yükleniyor… (Python ve model tarayıcıda hazırlanıyor, ilk açılış ~20 sn sürebilir)</p></div>
+  <div id="root"></div>
+  <style>@keyframes d{to{transform:rotate(360deg)}}</style>
+  <div id="boot" style="position:fixed;inset:0;z-index:99999;background:#fff;display:flex;align-items:flex-start;justify-content:flex-start;font-family:system-ui,sans-serif;color:#333;text-align:left">
+    <div style="max-width:440px;padding:14vh 1.5rem 0 8vw">
+      <div style="width:42px;height:42px;margin:0 0 1.2rem;border:4px solid #ddd;border-top-color:#e03c4b;border-radius:50%;animation:d 1s linear infinite"></div>
+      <h2 style="margin:0 0 .6rem">🔢 Rakam Tanıma Stüdyosu</h2>
+      <p style="margin:0;line-height:1.5">Python ve makine öğrenmesi modeli tarayıcınızda hazırlanıyor.<br>İlk açılışta yaklaşık 50 MB indirilir, <b>20-60 saniye</b> sürebilir. Lütfen sayfayı kapatmayın.</p>
+    </div>
+  </div>
+  <script>
+    const t = setInterval(() => {
+      if (document.body.innerText.includes("Tahmin Et")) { document.getElementById("boot").remove(); clearInterval(t); }
+    }, 300);
+  </script>
   <script type="module">
     import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
     mount(
